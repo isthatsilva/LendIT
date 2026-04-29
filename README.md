@@ -1,4 +1,4 @@
-# Lend IT Book Kiosk — P2
+# LendIT Book Kiosk
 
 A Redbox-style book lending kiosk: hourly billing, library card auth, donations, reservations, and email notifications.
 
